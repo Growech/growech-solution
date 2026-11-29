@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.threads.com/@whoisthisadam/post/DgTOxnVAWEy",
+    "platform": "Threads",
+    "category": "Workflow & AI Automation",
+    "author": "whoisthisadam",
+    "content": "whoisthisadam 19h I STOPPED BELIEVING MY AI AGENT WHEN IT SAYS \"DONE\" so I wrote down the rules I kept re-teaching it, and open-sourced them. it's called agentproof. a protocol for AI coding agents. the idea? instead of handing the agent a ticket and hoping \"tests pass\" means it works... agentproof makes it sign a contract before touching anything. 1 7 2",
+    "budget": "Not Specified",
+    "postUrl": "https://www.threads.com/@whoisthisadam/post/DgTOxnVAWEy",
+    "freshnessBadge": "🕒 TODAY (20h ago)",
+    "minutesAgo": 1182,
+    "timestamp": "2026-11-28T21:34:04.000Z",
+    "pitch": "Adam, that agentproof protocol hits the exact pain point we run into building custom AI automation workflows. Nothing worse than an agent claiming success while the logic is broken. \n\nIf you ever want to stress-test those rules on heavier API integrations or custom Next.js backends, let me know. \n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
     "id": "https://www.threads.com/@i.bellistic/post/DgOtndxklHy",
     "platform": "Threads",
     "category": "Workflow & AI Automation",
