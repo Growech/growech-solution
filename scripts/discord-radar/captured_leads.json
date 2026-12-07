@@ -1,5 +1,19 @@
 [
   {
+    "id": "https://community.n8n.io/t/hiring-freelancer-or-duo-ai-automation-pilot-for-a-portuguese-accounting-firm-fixed-price-remote-portuguese-required/334323",
+    "serverName": "n8n Community Network",
+    "serverInvite": "https://community.n8n.io/c/jobs",
+    "category": "Workflow & AI Automation",
+    "title": "[HIRING] Freelancer or duo – AI automation pilot for a Portuguese accounting firm (fixed price, remote, Portuguese required)",
+    "author": "Recrutamento_Zaen",
+    "content": "[HIRING] Freelancer or duo – AI automation pilot for a Portuguese accounting firm (fixed price, remote, Portuguese required) — Hi everyone, I'm looking for a freelancer, or a duo who already work together, to build an 8-week pilot for an accounting firm in Portugal. **The problem** Every month, accounting firms manually check each client's bank statements against their invoices, find payments with no invoice, and chase clie",
+    "budget": "€150",
+    "discordContact": null,
+    "postUrl": "https://community.n8n.io/t/hiring-freelancer-or-duo-ai-automation-pilot-for-a-portuguese-accounting-firm-fixed-price-remote-portuguese-required/334323",
+    "timestamp": "2026-12-07T23:48:21.634Z",
+    "pitch": "Hey! Saw your n8n post for the Portuguese accounting firm. We build these bank-to-invoice reconciliation workflows all the time, complete with robust n8n error-retries and WhatsApp notification flows. \n\nWant to see a quick 1-minute video of a similar setup before deciding?\n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
     "id": "https://community.n8n.io/t/hiring-n8n-ai-automation-developer-long-term-startup-partnership-remote/333076",
     "serverName": "n8n Community Network",
     "serverInvite": "https://community.n8n.io/c/jobs",
