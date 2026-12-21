@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.threads.com/@matthewswong_tech/post/DhNY7mfDv1x",
+    "platform": "Threads",
+    "category": "Workflow & AI Automation",
+    "author": "matthewswong_tech",
+    "content": "matthewswong_tech AI Agents 5h AAS Core lets your coding agent compare skills and explain its choices, and you preview the plan before anything installs. It sits on sickn33/agentic-awesome-skills, a library of 3,882+ SKILL.md skills. Run aas stack validate, then aas stack plan. The README's catch: a valid manifest does not certify semantic fit or safety. A person still reads the plan. When your agent picks its own skills, what do you check in the plan before you let it install? 1",
+    "budget": "Not Specified",
+    "postUrl": "https://www.threads.com/@matthewswong_tech/post/DhNY7mfDv1x",
+    "freshnessBadge": "🕒 TODAY (6h ago)",
+    "minutesAgo": 346,
+    "timestamp": "2026-12-21T11:38:45.000Z",
+    "pitch": "That README warning is spot on. For autonomous stack plans, I check third-party dependency scopes and strict read-only boundaries before approving installs. \n\nWe build custom AI agent workflows and n8n automations at Growech if you ever need to scale this. Want me to send over a 1-minute video demo of our recent setups?\n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
     "id": "https://www.threads.com/@lika_coastline/post/DhMsYB9iv16",
     "platform": "Threads",
     "category": "Workflow & AI Automation",
