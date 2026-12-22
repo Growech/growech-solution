@@ -1,5 +1,19 @@
 [
   {
+    "id": "https://community.n8n.io/t/hiring-python-and-n8n-developer-for-a-vpn-service-remote/339087",
+    "serverName": "n8n Community Network",
+    "serverInvite": "https://community.n8n.io/c/jobs",
+    "category": "Workflow & AI Automation",
+    "title": "[Hiring] Python and n8n developer for a VPN service (remote)",
+    "author": "N977PE",
+    "content": "[Hiring] Python and n8n developer for a VPN service (remote) — Hi everyone! I’m planning to launch my own VPN service and I’m looking for a developer who can help me set up the app and automate subscription management using Python and n8n. I’d like to start with a small paid task. The first step is to design a workflow that lets users check their subscription s",
+    "budget": "rate,",
+    "discordContact": null,
+    "postUrl": "https://community.n8n.io/t/hiring-python-and-n8n-developer-for-a-vpn-service-remote/339087",
+    "timestamp": "2026-12-22T04:19:36.225Z",
+    "pitch": "Saw your post about the VPN setup and n8n sub management. We build these exact webhook flows and error-retries at Growech all the time. Happy to knock out your paid test task. \n\nWant to see a 1-minute loom demo of our past n8n work first?\n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
     "id": "https://community.n8n.io/t/hiring-founding-technical-lead-ai-automation-remote-anywhere-in-the-world/336813",
     "serverName": "n8n Community Network",
     "serverInvite": "https://community.n8n.io/c/jobs",
