@@ -1,5 +1,33 @@
 [
   {
+    "id": "https://community.n8n.io/t/hiring-full-time-freelance-gtm-engineer-b2b-outbound-ai-automation-remote/339972",
+    "serverName": "n8n Community Network",
+    "serverInvite": "https://community.n8n.io/c/jobs",
+    "category": "Workflow & AI Automation",
+    "title": "[HIRING] Full-Time Freelance GTM Engineer (B2B Outbound & AI Automation), Remote",
+    "author": "davidwessell",
+    "content": "[HIRING] Full-Time Freelance GTM Engineer (B2B Outbound & AI Automation), Remote — Company: RingFree Communications, a US-based managed business communications provider serving approximately 900 customers. We are building a scalable, predictable direct customer acquisition program. Role: We are hiring a full-time freelance GTM Engineer to design, build, and run our B2B outbound an",
+    "budget": "$4,000/mo",
+    "discordContact": null,
+    "postUrl": "https://community.n8n.io/t/hiring-full-time-freelance-gtm-engineer-b2b-outbound-ai-automation-remote/339972",
+    "timestamp": "2026-12-24T17:13:24.890Z",
+    "pitch": "RingFree needs a solid GTM and n8n pipeline for that 900-customer base. I build robust outbound loops with proper API webhooks and error-retries so leads don't slip through the cracks. \n\nWant to check a quick 1-minute video demo of my n8n setups?\n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
+    "id": "https://community.n8n.io/t/hiring-junior-automation-operations-engineer-who-finds-the-real-bottleneck-remote-part-time/340078",
+    "serverName": "n8n Community Network",
+    "serverInvite": "https://community.n8n.io/c/jobs",
+    "category": "Workflow & AI Automation",
+    "title": "[Hiring] Junior automation & operations engineer who finds the real bottleneck (remote, part-time)",
+    "author": "marco_cryptofiscal",
+    "content": "[Hiring] Junior automation & operations engineer who finds the real bottleneck (remote, part-time) — We’re CryptoFiscal, a small remote team. We help people set up companies, residencies and bank accounts in several countries. Our problem isn’t a lack of tools. Files get stuck: a bank asks for one more paper, a client doesn’t know what to send, and three days go by before anyone notices. We want so",
+    "budget": "Negotiable / Market Rate",
+    "discordContact": null,
+    "postUrl": "https://community.n8n.io/t/hiring-junior-automation-operations-engineer-who-finds-the-real-bottleneck-remote-part-time/340078",
+    "timestamp": "2026-12-24T17:13:10.107Z",
+    "pitch": "Hey, saw your post on CryptoFiscal's bottleneck. Files sitting for three days because a bank or client stalled is an easy fix with an n8n webhook and Slack alert loop. \n\nWant me to shoot over a 1-minute loom showing how we'd wire that up?\n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
     "id": "https://community.n8n.io/t/hiring-hong-kong-hybrid-corporate-operations-manager-ai-native-hsbcode-ai/339879",
     "serverName": "n8n Community Network",
     "serverInvite": "https://community.n8n.io/c/jobs",
