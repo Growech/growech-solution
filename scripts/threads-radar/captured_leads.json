@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.threads.com/@xuleron/post/DhotLqZG5Sn",
+    "platform": "Threads",
+    "category": "Workflow & AI Automation",
+    "author": "xuleron",
+    "content": "xuleron AI Agents 21h Everyone wants AI agents that talk to each other all day. I tried that with 20+ bots. They kept waking each other up and burned my plan faster than they shipped code. My 3 hard rules for 2027: 1. One bot owns one small job, never a whole project 2. Every bot stops and leaves a 3-line handoff note 3. I check results twice a day instead of babysitting pings Less autonomy actually made the team faster. How do you stop your AI tools from creating more work than they save? AIAgents 5 10 1",
+    "budget": "Not Specified",
+    "postUrl": "https://www.threads.com/@xuleron/post/DhotLqZG5Sn",
+    "freshnessBadge": "🕒 TODAY (22h ago)",
+    "minutesAgo": 1310,
+    "timestamp": "2027-01-01T02:15:12.000Z",
+    "pitch": "Spot on. Infinite autonomous loops just drain API credits. \n\nWe build custom n8n and AI agent workflows with strict validation checkpoints so bots execute specific tasks and pause for review. \n\nWant to see a quick 1-minute video demo of how we structure these handoffs?\n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
+    "id": "https://www.threads.com/@dhani.intan/post/DhrCggujBN8",
+    "platform": "Threads",
+    "category": "Website Development",
+    "author": "dhani.intan",
+    "content": "dhani.intan 3m Things I learned after almost 3 years freelancing as a VA for intl clients. Lesson 4: VA courses are not for everyone. They're for those feeling lost from the overwhelming information online. And dont have the time to sort through everything themselves. They need someone to feed the information to them.",
+    "budget": "Not Specified",
+    "postUrl": "https://www.threads.com/@dhani.intan/post/DhrCggujBN8",
+    "freshnessBadge": "🔥 ULTRA-FRESH (Just 4m ago)",
+    "minutesAgo": 4,
+    "timestamp": "2027-01-01T23:59:58.000Z",
+    "pitch": "Spot on. Too many people sell noise instead of actual curation. \n\nIf you ever want to turn those course frameworks into an automated platform or custom web app, let me know. I can shoot over a 1-minute Loom of how we build fast with Next.js. \n\nMustafa | Growech Solution\nPortfolio: growech.site"
+  },
+  {
     "id": "https://www.threads.com/@merveilleusexe/post/Dho-jsTiA18",
     "platform": "Threads",
     "category": "Workflow & AI Automation",
